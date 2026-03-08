@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>صفحة شايش محمد</title>
+</head>
+<body>
+    <header>
+        <h2><a href="#home" class="logo">شايش محمد</a></h2>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#about">عني</a></li>
+                <li><a href="#skills">المهارات</a></li>
+                <li><a href="#projects">مشاريعي</a></li>
+                <li><a href="#contact">تواصل</a></li>
+                <li><a href="login.php">دخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>مرحباً، أنا شايش محمد</h1>
+                <p>طالب علوم حاسب، أحب البرمجة وتصميم المواقع، وأسعى دائماً للتعلم وتطوير نفسي في المجال.</p>
+                <div class="hero-actions">
+                    <a href="#about" class="btn">المزيد عني</a>
+                    <a href="#contact" class="btn outline">تواصل معي</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>نبذة قصيرة</h2>
+                <p>أنا شايش محمد، مهتم بعلوم الحاسب، التطوير والتصميم. أحب أن أتعلم تقنيات جديدة وأحل المشكلات بطريقة منظمة، وأؤمن أن التعلم المستمر هو الطريق نحو الإبداع.</p>
+                <p>من هواياتي قراءة المقالات التقنية، تجربة مشاريع صغيرة، والعمل على تحسين تجربة المستخدم في المواقع والتطبيقات.</p>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <h2>المهارات</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>الويب</h3>
+                        <p>HTML، CSS، JavaScript، PHP</p>
+                    </div>
+                    <div class="card">
+                        <h3>البرمجة</h3>
+                        <p>Python، C، خوارزميات وهياكل بيانات</p>
+                    </div>
+                    <div class="card">
+                        <h3>أدوات</h3>
+                        <p>Git، VS Code، Chrome DevTools</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>بعض مشاريعي</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>موقع شخصي</h3>
+                        <p>موقع متكامل للتعريف بنفسي ومهاراتي، يعتمد على HTML وCSS وJavaScript.</p>
+                    </div>
+                    <div class="card">
+                        <h3>نموذج تسجيل دخول</h3>
+                        <p>نموذج تسجيل دخول بسيط باستخدام PHP وSessions لحفظ حالة المستخدم.</p>
+                    </div>
+                    <div class="card">
+                        <h3>مشروع تعليمي</h3>
+                        <p>مشروع صغير لحل مسائل برمجية وتعلم المفاهيم الأساسية في Python.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2>تواصل معي</h2>
+                <p>إذا أردت الحديث عن مشروع أو فكرة أو تبادل معرفة، أرسل رسالة عبر النموذج التالي:</p>
+                <form>
+                    <div class="form-grid">
+                        <label>
+                            الاسم
+                            <input type="text" placeholder="اكتب اسمك" required>
+                        </label>
+                        <label>
+                            البريد الإلكتروني
+                            <input type="email" placeholder="example@mail.com" required>
+                        </label>
+                    </div>
+                    <label>
+                        الرسالة
+                        <textarea rows="5" placeholder="اكتب رسالتك هنا" required></textarea>
+                    </label>
+                    <button type="submit" class="btn">إرسال</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 شايش محمد | جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
